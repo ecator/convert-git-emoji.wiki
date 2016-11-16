@@ -1,0 +1,1 @@
+本JS一共支持877个表情代码，详情请查看[demo](http://gemoji.nocode.site/)
